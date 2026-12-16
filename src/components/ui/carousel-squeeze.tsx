@@ -1,7 +1,7 @@
 "use client";
 
 import Image from "next/image";
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useState } from "react";
 import { cn } from "@/lib/utils";
 
 export type SqueezeSlide = {
@@ -47,11 +47,6 @@ export function SqueezeCarousel({
     return () => media.removeEventListener("change", update);
   }, []);
 
-  const order = useMemo(() => {
-    if (!slides.length) return [];
-    return Array.from({ length: slides.length }, (_, offset) => wrap(active + offset, slides.length));
-  }, [active, slides.length]);
-
   if (!slides.length) return null;
 
   const move = (offset: number) => setActive((current) => wrap(current + offset, slides.length));
@@ -85,14 +80,12 @@ export function SqueezeCarousel({
         className="flex w-full gap-2 overflow-hidden rounded-xl"
         style={{ height }}
       >
-        {order.map((slideIndex, position) => {
-          const slide = slides[slideIndex];
-          const isActive = position === 0;
-          const width = isActive ? "minmax(0, 7fr)" : "minmax(22px, 1fr)";
+        {slides.map((slide, slideIndex) => {
+          const isActive = slideIndex === active;
 
           return (
             <button
-              key={`${slide.id ?? slideIndex}-${active}`}
+              key={slide.id ?? slideIndex}
               type="button"
               role="tab"
               aria-selected={isActive}
@@ -107,7 +100,6 @@ export function SqueezeCarousel({
               style={{
                 flex: `${isActive ? 7 : 1} 1 0%`,
                 transition: reducedMotion ? "none" : `flex ${duration}ms cubic-bezier(0.16, 1, 0.3, 1)`,
-                gridTemplateColumns: width,
               }}
             >
               {slide.image ? (
