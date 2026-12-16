@@ -31,7 +31,7 @@ export function SqueezeCarousel({
   slides,
   defaultIndex = 0,
   height = "clamp(220px, 36vw, 340px)",
-  duration = 650,
+  duration = 1000,
   controls = true,
   label = "Featured projects",
   className,
