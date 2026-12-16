@@ -26,7 +26,7 @@ export function Projects() {
       </div>
 
       <div className="mt-10">
-        <SqueezeCarousel slides={slides} label="Selected projects" />
+        <SqueezeCarousel slides={slides} label="Selected projects" controls={false} />
       </div>
     </section>
   );
