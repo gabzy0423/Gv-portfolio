@@ -52,7 +52,10 @@ export function SqueezeCarousel({
   const move = (offset: number) => setActive((current) => wrap(current + offset, slides.length));
 
   return (
-    <div className={cn("w-full", className)}>
+    <div
+      className={cn("w-full", className)}
+      onMouseLeave={() => setActive(wrap(defaultIndex, slides.length))}
+    >
       {controls && slides.length > 1 && (
         <div className="mb-4 flex justify-end gap-2">
           <button
