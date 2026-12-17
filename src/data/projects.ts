@@ -85,6 +85,7 @@ export const projects: Project[] = [
       { src: "/images/projects/Pasig/BusManagement.png", alt: "GoPasig bus management dashboard" },
       { src: "/images/projects/Pasig/DispatchManagement.png", alt: "GoPasig dispatch management dashboard" },
       { src: "/images/projects/Pasig/DriverManagement.png", alt: "GoPasig driver management dashboard" },
+      { src: "/images/projects/Pasig/ServiceAlert.png", alt: "GoPasig service alerts dashboard" },
       { src: "/images/projects/Pasig/ServiceSchedule.png", alt: "GoPasig route service schedules" },
       { src: "/images/projects/Pasig/ScheduleManagement.png", alt: "GoPasig route and stop management dashboard" },
       { src: "/images/projects/Pasig/AdminReport.png", alt: "GoPasig incident and reports dashboard" },
