@@ -93,6 +93,7 @@ export const projects: Project[] = [
     secondaryGallery: [
       { src: "/images/projects/Pasig/LiveFleetMap.png", alt: "GoPasig live fleet map", width: 1897, height: 906 },
       { src: "/images/projects/Pasig/Utilization.png", alt: "GoPasig fleet utilization", width: 1895, height: 902 },
+      { src: "/images/projects/Pasig/DriverPerformance.png", alt: "GoPasig driver performance", width: 1898, height: 907 },
     ],
     mobileGallery: [
       { src: "/images/projects/Pasig/Driver_dashboard.png", alt: "GoPasig driver dashboard mobile view" },
