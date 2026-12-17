@@ -29,13 +29,14 @@ export function ProjectImageCarousel({
     setActiveIndex((index) => (index + offset + images.length) % images.length);
   };
   const frameClass = `group relative block overflow-hidden bg-neutral-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-4 focus-visible:ring-offset-background ${isMobile ? "rounded-[1.5rem]" : ""} ${aspectRatio ? "" : isMobile ? "aspect-[9/19]" : "aspect-[1.9/1]"}`;
+  const slideWidth = 100 / images.length;
   const slideTrack = (
     <div
-      className="absolute inset-0 flex transition-transform duration-500 ease-out motion-reduce:transition-none"
-      style={{ transform: `translateX(-${activeIndex * 100}%)` }}
+      className="absolute left-0 top-0 flex h-full transition-transform duration-500 ease-out motion-reduce:transition-none"
+      style={{ width: `${images.length * 100}%`, transform: `translateX(-${activeIndex * slideWidth}%)` }}
     >
       {images.map((image, index) => (
-        <div key={image.src} aria-hidden={index !== activeIndex} className="relative h-full w-full shrink-0 bg-neutral-100">
+        <div key={image.src} aria-hidden={index !== activeIndex} className="relative h-full shrink-0 bg-neutral-100" style={{ width: `${slideWidth}%` }}>
           <Image
             src={image.src}
             alt={image.alt}
