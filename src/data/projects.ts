@@ -51,9 +51,9 @@ export const projects: Project[] = [
     slug: "project-four",
     title: "Fourth project placeholder",
     category: "Business system",
-    image: "/images/projects/project-four-masonry.png",
-    imageWidth: 1122,
-    imageHeight: 1000,
+    image: "/images/projects/Pasig/Pasig_Login.png",
+    imageWidth: 1887,
+    imageHeight: 906,
     summary: "Add another featured project, product, or case study here.",
     description:
       "Replace this placeholder with the project context, your contribution, implementation details, and outcome.",
