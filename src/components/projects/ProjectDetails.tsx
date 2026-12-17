@@ -121,7 +121,7 @@ export function ProjectDetails({ project }: { project: Project }) {
                   GoPasig <span className="px-1 text-line">/</span> Fleet operator dashboard
                 </figcaption>
               </figure>
-            )}
+            ) : null}
           </div>
           <figure className="mx-auto w-full max-w-[330px] lg:mx-0">
             <ProjectImageCarousel images={project.mobileGallery} title={project.title} href={project.projectUrl} layout="mobile" />
