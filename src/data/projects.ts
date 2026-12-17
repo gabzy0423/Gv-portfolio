@@ -51,6 +51,13 @@ export const projects: Project[] = [
     imageWidth: 1917,
     imageHeight: 893,
     imageFit: "contain",
+    gallery: [
+      { src: "/images/projects/TTL/Section1.png", alt: "The Learning Lab website, section 1" },
+      { src: "/images/projects/TTL/Section2.png", alt: "The Learning Lab website, section 2" },
+      { src: "/images/projects/TTL/Section3.png", alt: "The Learning Lab website, section 3" },
+      { src: "/images/projects/TTL/Section4.png", alt: "The Learning Lab website, section 4" },
+      { src: "/images/projects/TTL/Section5.png", alt: "The Learning Lab website, section 5" },
+    ],
     summary:
       "A responsive learning and digital solutions website featuring program pages, team and gallery sections, and a contact form with email delivery.",
     description:
