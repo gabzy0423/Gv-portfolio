@@ -2,76 +2,6 @@ import type { Project } from "@/types/portfolio";
 
 export const projects: Project[] = [
   {
-    slug: "devcore-digital-solutions-agency",
-    title: "DevCore — Digital Solutions Agency",
-    category: "Product platform",
-    image: "/images/projects/DevCore/DevCore Digital Products Showcase.png",
-    imageWidth: 1672,
-    imageHeight: 941,
-    imageFit: "contain",
-    gallery: [
-      { src: "/images/projects/DevCore/DevCore Digital Products Showcase.png", alt: "DevCore homepage preview" },
-      { src: "/images/projects/DevCore/Section1.png", alt: "DevCore digital solutions and service cards" },
-      { src: "/images/projects/DevCore/Section2.png", alt: "DevCore team profiles" },
-    ],
-    summary: "A modern software agency website showcasing digital solutions and technical expertise.",
-    description:
-      "A frontend-focused presentation site for DevCore, designed to communicate its digital services through a clear, responsive interface and a polished visual system.",
-    role: "Frontend Dev",
-    technologies: ["Technology", "Framework", "Tool"],
-    outcome: "A polished, responsive website that presents DevCore’s services and helps potential clients get in touch.",
-    projectUrl: "https://dev-core-beryl.vercel.app/",
-  },
-  {
-    slug: "balay-ni-isay-resort-website",
-    title: "Balay ni Isay — Resort Website",
-    category: "Hospitality website",
-    image: "/images/projects/Balay/Balay_ni_isay.png",
-    imageWidth: 1416,
-    imageHeight: 705,
-    imageFit: "contain",
-    gallery: [
-      { src: "/images/projects/Balay/Balay_ni_isay.png", alt: "Balay ni Isay resort homepage" },
-      { src: "/images/projects/Balay/Section1.png", alt: "Balay ni Isay website, section 1" },
-      { src: "/images/projects/Balay/Section2.png", alt: "Balay ni Isay website, section 2" },
-      { src: "/images/projects/Balay/Section3.png", alt: "Balay ni Isay website, section 3" },
-      { src: "/images/projects/Balay/Section4.png", alt: "Balay ni Isay website, section 4" },
-      { src: "/images/projects/Balay/Section5.png", alt: "Balay ni Isay website, section 5" },
-    ],
-    summary: "A resort website that showcases amenities, packages, rates, and contact details for potential guests.",
-    description: "A responsive resort website designed to help guests explore Balay ni Isay and plan their stay.",
-    role: "Frontend Dev",
-    technologies: ["React", "JavaScript", "Vite", "Tailwind CSS", "React Router"],
-    outcome: "A clear digital presence that makes the resort easier to explore and discover.",
-    projectUrl: "https://balay-ni-isay.vercel.app/",
-  },
-  {
-    slug: "the-learning-lab",
-    title: "The Learning Lab",
-    category: "Learning platform",
-    image: "/images/projects/TTL/TTL.png",
-    imageWidth: 1917,
-    imageHeight: 893,
-    imageFit: "contain",
-    gallery: [
-      { src: "/images/projects/TTL/TTL.png", alt: "The Learning Lab homepage" },
-      { src: "/images/projects/TTL/Section1.png", alt: "The Learning Lab website, section 1" },
-      { src: "/images/projects/TTL/Section2.png", alt: "The Learning Lab website, section 2" },
-      { src: "/images/projects/TTL/Section3.png", alt: "The Learning Lab website, section 3" },
-      { src: "/images/projects/TTL/Section4.png", alt: "The Learning Lab website, section 4" },
-      { src: "/images/projects/TTL/Section5.png", alt: "The Learning Lab website, section 5" },
-    ],
-    summary:
-      "A responsive learning and digital solutions website featuring program pages, team and gallery sections, and a contact form with email delivery.",
-    description:
-      "A responsive website for The Learning Lab, with learning program pages, digital solutions, team profiles, a photo and video gallery, and a working contact form.",
-    role: "Full-stack developer",
-    technologies: ["Next.js 16", "React 19", "TypeScript", "Tailwind CSS", "Nodemailer"],
-    outcome:
-      "Delivered a polished, mobile-friendly website with a contact form that sends inquiries through Hostinger Email.",
-    projectUrl: "https://the-learning-lab-phi.vercel.app/",
-  },
-  {
     slug: "gopasig-fleet-transit-operations-platform",
     title: "GoPasig — Fleet & Transit Operations Platform",
     category: "Public transport platform",
@@ -113,6 +43,80 @@ export const projects: Project[] = [
     technologies: ["PHP", "Laravel 12", "Livewire", "MySQL", "Tailwind CSS", "Alpine.js"],
     outcome: "Unified fleet operations and commuter service workflows into one responsive web platform for day-to-day transport coordination.",
   },
+
+  {
+    slug: "balay-ni-isay-resort-website",
+    title: "Balay ni Isay — Resort Website",
+    category: "Hospitality website",
+    image: "/images/projects/Balay/Balay_ni_isay.png",
+    imageWidth: 1416,
+    imageHeight: 705,
+    imageFit: "contain",
+    gallery: [
+      { src: "/images/projects/Balay/Balay_ni_isay.png", alt: "Balay ni Isay resort homepage" },
+      { src: "/images/projects/Balay/Section1.png", alt: "Balay ni Isay website, section 1" },
+      { src: "/images/projects/Balay/Section2.png", alt: "Balay ni Isay website, section 2" },
+      { src: "/images/projects/Balay/Section3.png", alt: "Balay ni Isay website, section 3" },
+      { src: "/images/projects/Balay/Section4.png", alt: "Balay ni Isay website, section 4" },
+      { src: "/images/projects/Balay/Section5.png", alt: "Balay ni Isay website, section 5" },
+    ],
+    summary: "A resort website that showcases amenities, packages, rates, and contact details for potential guests.",
+    description: "A responsive resort website designed to help guests explore Balay ni Isay and plan their stay.",
+    role: "Frontend Dev",
+    technologies: ["React", "JavaScript", "Vite", "Tailwind CSS", "React Router"],
+    outcome: "A clear digital presence that makes the resort easier to explore and discover.",
+    projectUrl: "https://balay-ni-isay.vercel.app/",
+  },
+
+  {
+    slug: "the-learning-lab",
+    title: "The Learning Lab",
+    category: "Learning platform",
+    image: "/images/projects/TTL/TTL.png",
+    imageWidth: 1917,
+    imageHeight: 893,
+    imageFit: "contain",
+    gallery: [
+      { src: "/images/projects/TTL/TTL.png", alt: "The Learning Lab homepage" },
+      { src: "/images/projects/TTL/Section1.png", alt: "The Learning Lab website, section 1" },
+      { src: "/images/projects/TTL/Section2.png", alt: "The Learning Lab website, section 2" },
+      { src: "/images/projects/TTL/Section3.png", alt: "The Learning Lab website, section 3" },
+      { src: "/images/projects/TTL/Section4.png", alt: "The Learning Lab website, section 4" },
+      { src: "/images/projects/TTL/Section5.png", alt: "The Learning Lab website, section 5" },
+    ],
+    summary:
+      "A responsive learning and digital solutions website featuring program pages, team and gallery sections, and a contact form with email delivery.",
+    description:
+      "A responsive website for The Learning Lab, with learning program pages, digital solutions, team profiles, a photo and video gallery, and a working contact form.",
+    role: "Full-stack developer",
+    technologies: ["Next.js 16", "React 19", "TypeScript", "Tailwind CSS", "Nodemailer"],
+    outcome:
+      "Delivered a polished, mobile-friendly website with a contact form that sends inquiries through Hostinger Email.",
+    projectUrl: "https://the-learning-lab-phi.vercel.app/",
+  },
+
+  {
+    slug: "devcore-digital-solutions-agency",
+    title: "DevCore — Digital Solutions Agency",
+    category: "Product platform",
+    image: "/images/projects/DevCore/DevCore Digital Products Showcase.png",
+    imageWidth: 1672,
+    imageHeight: 941,
+    imageFit: "contain",
+    gallery: [
+      { src: "/images/projects/DevCore/DevCore Digital Products Showcase.png", alt: "DevCore homepage preview" },
+      { src: "/images/projects/DevCore/Section1.png", alt: "DevCore digital solutions and service cards" },
+      { src: "/images/projects/DevCore/Section2.png", alt: "DevCore team profiles" },
+    ],
+    summary: "A modern software agency website showcasing digital solutions and technical expertise.",
+    description:
+      "A frontend-focused presentation site for DevCore, designed to communicate its digital services through a clear, responsive interface and a polished visual system.",
+    role: "Frontend Dev",
+    technologies: ["Technology", "Framework", "Tool"],
+    outcome: "A polished, responsive website that presents DevCore’s services and helps potential clients get in touch.",
+    projectUrl: "https://dev-core-beryl.vercel.app/",
+  },
+
   {
     slug: "project-five",
     title: "Fifth project placeholder",
@@ -127,6 +131,7 @@ export const projects: Project[] = [
     technologies: ["Technology", "Framework", "Tool"],
     outcome: "Add the result, metric, or lesson learned here.",
   },
+
   {
     slug: "project-six",
     title: "Sixth project placeholder",
