@@ -29,6 +29,13 @@ export const projects: Project[] = [
     imageWidth: 1416,
     imageHeight: 705,
     imageFit: "contain",
+    gallery: [
+      { src: "/images/projects/Balay/Section1.png", alt: "Balay ni Isay website, section 1" },
+      { src: "/images/projects/Balay/Section2.png", alt: "Balay ni Isay website, section 2" },
+      { src: "/images/projects/Balay/Section3.png", alt: "Balay ni Isay website, section 3" },
+      { src: "/images/projects/Balay/Section4.png", alt: "Balay ni Isay website, section 4" },
+      { src: "/images/projects/Balay/Section5.png", alt: "Balay ni Isay website, section 5" },
+    ],
     summary: "A resort website that showcases amenities, packages, rates, and contact details for potential guests.",
     description: "A responsive resort website designed to help guests explore Balay ni Isay and plan their stay.",
     role: "Frontend Dev",
