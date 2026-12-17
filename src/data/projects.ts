@@ -79,6 +79,7 @@ export const projects: Project[] = [
     imageWidth: 1887,
     imageHeight: 906,
     imageFit: "contain",
+    galleryDisplay: "stacked",
     gallery: [
       { src: "/images/projects/Pasig/Admin_dashboard.png", alt: "GoPasig admin dashboard fleet operations" },
       { src: "/images/projects/Pasig/Fleetop_dashoard.png", alt: "GoPasig fleet operator dashboard" },

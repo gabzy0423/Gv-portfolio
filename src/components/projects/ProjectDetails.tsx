@@ -96,12 +96,25 @@ export function ProjectDetails({ project }: { project: Project }) {
 
       {project.gallery?.length && project.mobileGallery?.length ? (
         <div className="mt-12 grid gap-10 lg:grid-cols-[minmax(0,1fr)_330px] lg:items-start">
-          <figure className="min-w-0">
-            <ProjectImageCarousel images={project.gallery} title={project.title} href={project.projectUrl} />
-            <figcaption className="mt-3 font-pixel text-xs text-muted">
-              {project.title} <span className="px-1 text-line">/</span> Fleet dashboards
-            </figcaption>
-          </figure>
+          <div className="min-w-0">
+            {project.galleryDisplay === "stacked" ? (
+              <div className="space-y-8">
+                {project.gallery.map((image) => (
+                  <figure key={image.src}>
+                    <ProjectImageCarousel images={[image]} title={project.title} />
+                    <figcaption className="mt-3 font-pixel text-xs text-muted">{image.alt}</figcaption>
+                  </figure>
+                ))}
+              </div>
+            ) : (
+              <figure>
+                <ProjectImageCarousel images={project.gallery} title={project.title} href={project.projectUrl} />
+                <figcaption className="mt-3 font-pixel text-xs text-muted">
+                  {project.title} <span className="px-1 text-line">/</span> Fleet dashboards
+                </figcaption>
+              </figure>
+            )}
+          </div>
           <figure className="mx-auto w-full max-w-[330px] lg:mx-0">
             <ProjectImageCarousel images={project.mobileGallery} title={project.title} href={project.projectUrl} layout="mobile" />
             <figcaption className="mt-3 font-pixel text-xs text-muted">

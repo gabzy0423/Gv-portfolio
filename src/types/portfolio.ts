@@ -8,6 +8,7 @@ export type Project = {
   imageFit?: "cover" | "contain";
   gallery?: { src: string; alt: string }[];
   mobileGallery?: { src: string; alt: string }[];
+  galleryDisplay?: "carousel" | "stacked";
   summary: string;
   description: string;
   role: string;
