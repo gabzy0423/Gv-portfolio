@@ -81,8 +81,8 @@ export const projects: Project[] = [
     imageFit: "contain",
     galleryDisplay: "stacked",
     gallery: [
-      { src: "/images/projects/Pasig/Admin_dashboard.png", alt: "GoPasig admin dashboard fleet operations" },
-      { src: "/images/projects/Pasig/Fleetop_dashoard.png", alt: "GoPasig fleet operator dashboard" },
+      { src: "/images/projects/Pasig/Admin_dashboard.png", alt: "GoPasig admin dashboard fleet operations", width: 1902, height: 910 },
+      { src: "/images/projects/Pasig/Fleetop_dashoard.png", alt: "GoPasig fleet operator dashboard", width: 1882, height: 900 },
     ],
     mobileGallery: [
       { src: "/images/projects/Pasig/Driver_dashboard.png", alt: "GoPasig driver dashboard mobile view" },

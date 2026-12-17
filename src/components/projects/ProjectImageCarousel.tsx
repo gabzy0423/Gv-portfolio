@@ -4,7 +4,7 @@ import { useState } from "react";
 import Image from "next/image";
 import { ChevronLeft, ChevronRight } from "lucide-react";
 
-type Screenshot = { src: string; alt: string };
+type Screenshot = { src: string; alt: string; width?: number; height?: number };
 
 export function ProjectImageCarousel({
   images,
@@ -22,11 +22,13 @@ export function ProjectImageCarousel({
   const [activeIndex, setActiveIndex] = useState(0);
   if (!images.length) return null;
   const isMobile = layout === "mobile";
+  const activeImage = images[activeIndex];
+  const aspectRatio = activeImage.width && activeImage.height ? `${activeImage.width} / ${activeImage.height}` : undefined;
 
   const move = (offset: number) => {
     setActiveIndex((index) => (index + offset + images.length) % images.length);
   };
-  const frameClass = `group relative block overflow-hidden bg-neutral-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-4 focus-visible:ring-offset-background ${isMobile ? "aspect-[9/19] rounded-[1.5rem]" : "aspect-[1.9/1]"}`;
+  const frameClass = `group relative block overflow-hidden bg-neutral-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-4 focus-visible:ring-offset-background ${isMobile ? "rounded-[1.5rem]" : ""} ${aspectRatio ? "" : isMobile ? "aspect-[9/19]" : "aspect-[1.9/1]"}`;
   const slideTrack = (
     <div
       className="absolute inset-0 flex transition-transform duration-500 ease-out motion-reduce:transition-none"
@@ -50,14 +52,14 @@ export function ProjectImageCarousel({
     <div className={isMobile ? "mx-auto w-full max-w-[330px]" : "relative overflow-hidden rounded-xl border border-line bg-white shadow-lg"}>
       <div className={isMobile ? "overflow-hidden rounded-[2rem] border-[8px] border-neutral-900 bg-neutral-900 p-1 shadow-xl" : ""}>
         {href ? (
-          <a href={href} target="_blank" rel="noreferrer" aria-label={`Visit ${title} website`} className={frameClass}>
+          <a href={href} target="_blank" rel="noreferrer" aria-label={`Visit ${title} website`} className={frameClass} style={aspectRatio ? { aspectRatio } : undefined}>
             {slideTrack}
             <span className="pointer-events-none absolute inset-0 grid place-items-center bg-black/0 text-sm font-semibold text-white opacity-0 transition-colors duration-300 group-hover:bg-black/45 group-hover:opacity-100 group-focus-visible:bg-black/45 group-focus-visible:opacity-100">
               Visit website
             </span>
           </a>
         ) : (
-          <div className={frameClass}>{slideTrack}</div>
+          <div className={frameClass} style={aspectRatio ? { aspectRatio } : undefined}>{slideTrack}</div>
         )}
       </div>
 
