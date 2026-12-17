@@ -114,6 +114,14 @@ export function ProjectDetails({ project }: { project: Project }) {
                 </figcaption>
               </figure>
             )}
+            {project.secondaryScreenshot && (
+              <figure className="mt-8">
+                <ProjectImageCarousel images={[project.secondaryScreenshot]} title={project.title} fit="contain" />
+                <figcaption className="mt-3 font-pixel text-xs text-muted">
+                  {project.title} <span className="px-1 text-line">/</span> Fleet operator dashboard
+                </figcaption>
+              </figure>
+            )}
           </div>
           <figure className="mx-auto w-full max-w-[330px] lg:mx-0">
             <ProjectImageCarousel images={project.mobileGallery} title={project.title} href={project.projectUrl} layout="mobile" />
