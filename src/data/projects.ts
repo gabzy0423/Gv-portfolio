@@ -45,6 +45,7 @@ export const projects: Project[] = [
     technologies: ["Next.js 16", "React 19", "TypeScript", "Tailwind CSS", "Nodemailer"],
     outcome:
       "Delivered a polished, mobile-friendly website with a contact form that sends inquiries through Hostinger Email.",
+    projectUrl: "https://the-learning-lab-phi.vercel.app/",
   },
   {
     slug: "project-four",
