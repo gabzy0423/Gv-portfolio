@@ -99,7 +99,7 @@ export function SqueezeCarousel({
               className={cn(
                 "group relative min-w-0 overflow-hidden rounded-lg border border-line text-left outline-none",
                 "focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-background",
-                slide.imageFit === "contain" ? "bg-white" : "bg-surface",
+                slide.imageFit === "contain" && isActive ? "bg-white" : "bg-surface",
                 isActive ? "basis-[58%]" : "basis-[8%]",
               )}
               style={{
@@ -113,7 +113,12 @@ export function SqueezeCarousel({
                   alt={slide.imageAlt ?? ""}
                   fill
                   sizes="(min-width: 1024px) 60vw, 90vw"
-                  className={cn(slide.imageFit === "contain" ? "object-contain" : "object-cover", "transition-transform duration-700 ease-out group-hover:scale-[1.03]")}
+                  className={cn(
+                    "transition-transform duration-700 ease-out",
+                    slide.imageFit === "contain"
+                      ? isActive ? "object-contain scale-100" : "object-cover scale-[1.08]"
+                      : "object-cover group-hover:scale-[1.03]",
+                  )}
                 />
               ) : (
                 <span className="absolute inset-0" style={{ background: slide.background }} aria-hidden="true" />
