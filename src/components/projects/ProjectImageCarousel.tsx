@@ -42,7 +42,7 @@ export function ProjectImageCarousel({
                 alt={image.alt}
                 fill
                 sizes="(min-width: 1024px) 896px, 100vw"
-                className="object-contain"
+                className="object-cover"
               />
             </div>
           ))}
