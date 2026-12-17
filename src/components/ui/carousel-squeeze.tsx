@@ -10,6 +10,7 @@ export type SqueezeSlide = {
   description?: string;
   image?: string;
   imageAlt?: string;
+  imageFit?: "cover" | "contain";
   background?: string;
   action?: string;
   href?: string;
@@ -96,8 +97,9 @@ export function SqueezeCarousel({
               onClick={() => setActive(slideIndex)}
               onMouseEnter={() => setActive(slideIndex)}
               className={cn(
-                "group relative min-w-0 overflow-hidden rounded-lg border border-line bg-surface text-left outline-none",
+                "group relative min-w-0 overflow-hidden rounded-lg border border-line text-left outline-none",
                 "focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-background",
+                slide.imageFit === "contain" ? "bg-neutral-950" : "bg-surface",
                 isActive ? "basis-[58%]" : "basis-[8%]",
               )}
               style={{
@@ -111,7 +113,7 @@ export function SqueezeCarousel({
                   alt={slide.imageAlt ?? ""}
                   fill
                   sizes="(min-width: 1024px) 60vw, 90vw"
-                  className="object-cover transition-transform duration-700 ease-out group-hover:scale-[1.03]"
+                  className={cn(slide.imageFit === "contain" ? "object-contain" : "object-cover", "transition-transform duration-700 ease-out group-hover:scale-[1.03]")}
                 />
               ) : (
                 <span className="absolute inset-0" style={{ background: slide.background }} aria-hidden="true" />

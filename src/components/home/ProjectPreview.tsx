@@ -9,6 +9,7 @@ export function Projects() {
     description: project.summary,
     image: project.image,
     imageAlt: `${project.title} preview`,
+    imageFit: project.imageFit,
     action: "View project",
     href: `/projects/${project.slug}`,
   }));
