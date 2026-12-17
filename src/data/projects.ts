@@ -20,7 +20,7 @@ export const projects: Project[] = [
     slug: "project-two",
     title: "Balay ni Isay — Resort Website",
     category: "Hospitality website",
-    image: "/images/projects/image.png",
+    image: "/images/projects/Balay/Balay_ni_isay.png",
     imageWidth: 1416,
     imageHeight: 705,
     summary: "A resort website that showcases amenities, packages, rates, and contact details for potential guests.",
