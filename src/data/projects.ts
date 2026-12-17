@@ -79,17 +79,10 @@ export const projects: Project[] = [
     imageWidth: 1887,
     imageHeight: 906,
     imageFit: "contain",
+    galleryDisplay: "stacked",
     gallery: [
       { src: "/images/projects/Pasig/Admin_dashboard.png", alt: "GoPasig admin dashboard fleet operations", width: 1902, height: 910 },
       { src: "/images/projects/Pasig/Fleetop_dashoard.png", alt: "GoPasig fleet operator dashboard", width: 1882, height: 900 },
-      { src: "/images/projects/Pasig/BusManagement.png", alt: "GoPasig bus management dashboard" },
-      { src: "/images/projects/Pasig/DispatchManagement.png", alt: "GoPasig dispatch management dashboard" },
-      { src: "/images/projects/Pasig/DriverManagement.png", alt: "GoPasig driver management dashboard" },
-      { src: "/images/projects/Pasig/AdminMaintenanceLogs.png", alt: "GoPasig fleet maintenance logs" },
-      { src: "/images/projects/Pasig/AdminReport.png", alt: "GoPasig incident and reports dashboard" },
-      { src: "/images/projects/Pasig/ScheduleManagement.png", alt: "GoPasig route and stop management dashboard" },
-      { src: "/images/projects/Pasig/ServiceSchedule.png", alt: "GoPasig route service schedules" },
-      { src: "/images/projects/Pasig/ServiceAlert.png", alt: "GoPasig service alerts dashboard" },
     ],
     mobileGallery: [
       { src: "/images/projects/Pasig/Driver_dashboard.png", alt: "GoPasig driver dashboard mobile view" },
