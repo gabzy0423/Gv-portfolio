@@ -20,7 +20,7 @@ export function NotchedProjectCard({ href, title, description, image, imageAlt =
         <div className="relative aspect-video overflow-hidden rounded-[28px] bg-neutral-100 p-[4%] dark:bg-neutral-900">
           {image && (
             <div className={`relative h-full w-full overflow-hidden rounded-[18px] border border-black/10 shadow-sm dark:border-white/10 ${imageFit === "contain" ? "bg-white" : "bg-surface dark:bg-background"}`}>
-              <Image src={image} alt={imageAlt} fill sizes="(min-width: 1024px) 270px, (min-width: 768px) 50vw, 100vw" className={imageFit === "contain" ? "object-contain" : "object-cover transition-transform duration-700 ease-in-out group-hover:scale-[1.04] group-focus-visible:scale-[1.04] motion-reduce:transform-none motion-reduce:transition-none"} />
+              <Image src={image} alt={imageAlt} fill sizes="(min-width: 1024px) 270px, (min-width: 768px) 50vw, 100vw" className={`${imageFit === "contain" ? "object-contain" : "object-cover"} transition-transform duration-700 ease-in-out group-hover:scale-[1.04] group-focus-visible:scale-[1.04] motion-reduce:transform-none motion-reduce:transition-none`} />
             </div>
           )}
         </div>
