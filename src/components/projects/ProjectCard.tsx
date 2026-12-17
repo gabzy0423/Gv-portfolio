@@ -11,7 +11,7 @@ const labels: Record<string, string[]> = {
 export function ProjectCard({ project }: { project: Project }) {
   const icons = technologies.filter(({ label }) => labels[project.slug]?.includes(label));
   return (
-    <NotchedProjectCard href={`/projects/${project.slug}`} title={project.title} description={project.summary} image={project.image} imageAlt={`${project.title} preview`}>
+    <NotchedProjectCard href={`/projects/${project.slug}`} title={project.title} description={project.summary} image={project.image} imageAlt={`${project.title} preview`} imageFit={project.slug === "project-four" ? "contain" : "cover"}>
       <div className="mt-4 flex flex-wrap items-center gap-3" aria-label="Technologies used">
         {icons.length ? icons.map(({ label, icon }) => (
           <span key={label} title={label} aria-label={label}><svg aria-hidden="true" className="size-5" viewBox="0 0 24 24" style={{ fill: `#${icon.hex}` }}><path d={icon.path} /></svg></span>

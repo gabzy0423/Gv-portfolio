@@ -9,15 +9,16 @@ export interface NotchedProjectCardProps {
   description?: string;
   image?: string;
   imageAlt?: string;
+  imageFit?: "cover" | "contain";
   children?: ReactNode;
 }
 
-export function NotchedProjectCard({ href, title, description, image, imageAlt = "", children }: NotchedProjectCardProps) {
+export function NotchedProjectCard({ href, title, description, image, imageAlt = "", imageFit = "cover", children }: NotchedProjectCardProps) {
   return (
     <Link href={href} className="group flex min-w-0 flex-col rounded-[28px] outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-4 focus-visible:ring-offset-background">
       <div className="relative">
-        <div className="relative aspect-[4/3] overflow-hidden rounded-[28px] bg-surface">
-          {image && <Image src={image} alt={imageAlt} fill sizes="(min-width: 1024px) 270px, (min-width: 768px) 50vw, 100vw" className="object-cover transition-transform duration-700 ease-in-out group-hover:scale-[1.04] group-focus-visible:scale-[1.04] motion-reduce:transform-none motion-reduce:transition-none" />}
+        <div className={`relative aspect-[4/3] overflow-hidden rounded-[28px] ${imageFit === "contain" ? "bg-white" : "bg-surface"}`}>
+          {image && <Image src={image} alt={imageAlt} fill sizes="(min-width: 1024px) 270px, (min-width: 768px) 50vw, 100vw" className={imageFit === "contain" ? "object-contain" : "object-cover transition-transform duration-700 ease-in-out group-hover:scale-[1.04] group-focus-visible:scale-[1.04] motion-reduce:transform-none motion-reduce:transition-none"} />}
         </div>
         <div aria-hidden="true" className="absolute bottom-0 right-0 size-[72px] rounded-tl-[44px] bg-background" />
         {[{ bottom: 72, right: 0 }, { bottom: 0, right: 72 }].map((position, index) => (
