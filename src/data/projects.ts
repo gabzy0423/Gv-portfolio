@@ -8,6 +8,7 @@ export const projects: Project[] = [
     image: "/images/projects/DevCore/DevCore Digital Products Showcase.png",
     imageWidth: 1672,
     imageHeight: 941,
+    imageFit: "contain",
     summary: "A modern software agency website showcasing digital solutions and technical expertise.",
     description:
       "A frontend-focused presentation site for DevCore, designed to communicate its digital services through a clear, responsive interface and a polished visual system.",
@@ -23,6 +24,7 @@ export const projects: Project[] = [
     image: "/images/projects/Balay/Balay_ni_isay.png",
     imageWidth: 1416,
     imageHeight: 705,
+    imageFit: "contain",
     summary: "A resort website that showcases amenities, packages, rates, and contact details for potential guests.",
     description: "A responsive resort website designed to help guests explore Balay ni Isay and plan their stay.",
     role: "Frontend Dev",
@@ -37,6 +39,7 @@ export const projects: Project[] = [
     image: "/images/projects/TTL/TTL.png",
     imageWidth: 1917,
     imageHeight: 893,
+    imageFit: "contain",
     summary:
       "A responsive learning and digital solutions website featuring program pages, team and gallery sections, and a contact form with email delivery.",
     description:
@@ -54,6 +57,7 @@ export const projects: Project[] = [
     image: "/images/projects/Pasig/Pasig_Login.png",
     imageWidth: 1887,
     imageHeight: 906,
+    imageFit: "contain",
     summary: "Add another featured project, product, or case study here.",
     description:
       "Replace this placeholder with the project context, your contribution, implementation details, and outcome.",

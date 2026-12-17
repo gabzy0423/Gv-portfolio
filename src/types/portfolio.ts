@@ -5,6 +5,7 @@ export type Project = {
   image?: string;
   imageWidth?: number;
   imageHeight?: number;
+  imageFit?: "cover" | "contain";
   summary: string;
   description: string;
   role: string;
