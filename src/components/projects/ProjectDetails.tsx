@@ -126,7 +126,7 @@ export function ProjectDetails({ project }: { project: Project }) {
           <figure className="mx-auto w-full max-w-[330px] lg:mx-0">
             <ProjectImageCarousel images={project.mobileGallery} title={project.title} href={project.projectUrl} layout="mobile" />
             <figcaption className="mt-3 font-pixel text-xs text-muted">
-              {project.title} <span className="px-1 text-line">/</span> Mobile views
+              GoPasig <span className="px-1 text-line">/</span> Driver&amp;Commuter Dashboard
             </figcaption>
           </figure>
         </div>
