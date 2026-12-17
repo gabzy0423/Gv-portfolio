@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "next/image";
+import Link from "next/link";
 import { useEffect, useState } from "react";
 import { cn } from "@/lib/utils";
 
@@ -79,7 +80,7 @@ export function SqueezeCarousel({
       )}
 
       <div
-        role="tablist"
+        role="group"
         aria-label={label}
         className="flex w-full gap-2 overflow-hidden rounded-xl"
         style={{ height }}
@@ -88,47 +89,55 @@ export function SqueezeCarousel({
           const isActive = slideIndex === active;
 
           return (
-            <button
+            <div
               key={slide.id ?? slideIndex}
-              type="button"
-              role="tab"
-              aria-selected={isActive}
-              aria-label={slide.title}
-              onClick={() => setActive(slideIndex)}
-              onMouseEnter={() => setActive(slideIndex)}
               className={cn(
-                "group relative min-w-0 overflow-hidden rounded-lg border border-line text-left outline-none",
-                "focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-background",
+                "group relative min-w-0 overflow-hidden rounded-lg border border-line",
                 slide.imageFit === "contain" && isActive ? "bg-white" : "bg-surface",
-                isActive ? "basis-[58%]" : "basis-[8%]",
               )}
+              onMouseEnter={() => setActive(slideIndex)}
               style={{
                 flex: `${isActive ? 7 : 1} 1 0%`,
                 transition: reducedMotion ? "none" : `flex ${duration}ms cubic-bezier(0.16, 1, 0.3, 1)`,
               }}
             >
-              {slide.image ? (
-                <Image
-                  src={slide.image}
-                  alt={slide.imageAlt ?? ""}
-                  fill
-                  sizes="(min-width: 1024px) 60vw, 90vw"
-                  className={cn(
-                    "transition-transform duration-700 ease-out",
-                    slide.imageFit === "contain"
-                      ? isActive ? "object-contain scale-100" : "object-cover scale-[1.08]"
-                      : "object-cover group-hover:scale-[1.03]",
+              <button
+                type="button"
+                aria-label={slide.title}
+                aria-pressed={isActive}
+                onClick={() => setActive(slideIndex)}
+                className="absolute inset-0 z-0 text-left outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-inset"
+              >
+                {slide.image ? (
+                  <Image
+                    src={slide.image}
+                    alt={slide.imageAlt ?? ""}
+                    fill
+                    sizes="(min-width: 1024px) 60vw, 90vw"
+                    className={cn(
+                      "transition-transform duration-700 ease-out",
+                      slide.imageFit === "contain"
+                        ? isActive ? "object-contain scale-100" : "object-cover scale-[1.08]"
+                        : "object-cover group-hover:scale-[1.03]",
+                    )}
+                  />
+                ) : (
+                  <span className="absolute inset-0" style={{ background: slide.background }} aria-hidden="true" />
+                )}
+                <span className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/10 to-transparent" aria-hidden="true" />
+              </button>
+              {isActive && (
+                <div className="pointer-events-none absolute inset-x-0 bottom-0 z-10 p-5">
+                  <p className="font-pixel text-xs font-bold uppercase tracking-[0.14em] text-accent">{slide.title}</p>
+                  {slide.description && <p className="mt-2 block max-w-xl text-xs leading-5 text-white/75">{slide.description}</p>}
+                  {slide.href && (
+                    <Link href={slide.href} className="pointer-events-auto mt-3 inline-flex text-xs font-semibold text-white transition-colors hover:text-accent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent">
+                      {slide.action ?? "View project"}
+                    </Link>
                   )}
-                />
-              ) : (
-                <span className="absolute inset-0" style={{ background: slide.background }} aria-hidden="true" />
+                </div>
               )}
-              <span className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/10 to-transparent" aria-hidden="true" />
-              <span className={cn("absolute inset-x-0 bottom-0 p-5 transition-opacity duration-300", isActive ? "opacity-100" : "opacity-0")}>
-                <span className="block font-pixel text-xs font-bold uppercase tracking-[0.14em] text-accent">{slide.title}</span>
-                <span className="mt-2 block max-w-xl text-xs leading-5 text-white/75">{slide.description}</span>
-              </span>
-            </button>
+            </div>
           );
         })}
       </div>
