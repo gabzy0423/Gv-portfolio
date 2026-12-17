@@ -9,6 +9,10 @@ export const projects: Project[] = [
     imageWidth: 1672,
     imageHeight: 941,
     imageFit: "contain",
+    gallery: [
+      { src: "/images/projects/DevCore/Section1.png", alt: "DevCore digital solutions and service cards" },
+      { src: "/images/projects/DevCore/Section2.png", alt: "DevCore team profiles" },
+    ],
     summary: "A modern software agency website showcasing digital solutions and technical expertise.",
     description:
       "A frontend-focused presentation site for DevCore, designed to communicate its digital services through a clear, responsive interface and a polished visual system.",

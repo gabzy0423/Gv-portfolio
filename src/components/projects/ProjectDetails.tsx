@@ -4,6 +4,7 @@ import { RocketLaunchIcon } from "@heroicons/react/24/outline";
 import { Mail } from "lucide-react";
 import { technologies } from "@/data/technologies";
 import type { Project } from "@/types/portfolio";
+import { ProjectImageCarousel } from "@/components/projects/ProjectImageCarousel";
 import { Breadcrumb, BreadcrumbItem, BreadcrumbLink, BreadcrumbList, BreadcrumbPage, BreadcrumbSeparator } from "@/components/ui/breadcrumb";
 
 const projectOneTechnologyLabels = ["Next.js", "TypeScript", "Tailwind CSS", "shadcn/ui"];
@@ -95,27 +96,35 @@ export function ProjectDetails({ project }: { project: Project }) {
 
       {project.image && (
         <figure className="mt-12">
-          <a
-            href={project.projectUrl}
-            target="_blank"
-            rel="noreferrer"
-            aria-label={`Visit ${project.title} website`}
-            className="group relative block overflow-hidden rounded-xl border border-line bg-surface focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-4 focus-visible:ring-offset-background"
-            style={{ aspectRatio: project.imageWidth && project.imageHeight ? `${project.imageWidth} / ${project.imageHeight}` : "16 / 9" }}
-          >
-            <Image
-              src={project.image}
-              alt={`${project.title} preview`}
-              fill
-              sizes="(min-width: 1024px) 896px, 100vw"
-              className="object-cover transition-transform duration-700 ease-out group-hover:scale-[1.02]"
+          {project.gallery?.length ? (
+            <ProjectImageCarousel
+              images={[{ src: project.image, alt: `${project.title} homepage preview` }, ...project.gallery]}
+              title={project.title}
+              href={project.projectUrl}
             />
-            <span className="absolute inset-0 grid place-items-center bg-black/0 text-sm font-semibold text-white opacity-0 transition duration-500 group-hover:bg-black/55 group-hover:opacity-100 group-focus-visible:bg-black/55 group-focus-visible:opacity-100">
-              Visit website
-            </span>
-          </a>
+          ) : (
+            <a
+              href={project.projectUrl}
+              target="_blank"
+              rel="noreferrer"
+              aria-label={`Visit ${project.title} website`}
+              className="group relative block overflow-hidden rounded-xl border border-line bg-surface focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-4 focus-visible:ring-offset-background"
+              style={{ aspectRatio: project.imageWidth && project.imageHeight ? `${project.imageWidth} / ${project.imageHeight}` : "16 / 9" }}
+            >
+              <Image
+                src={project.image}
+                alt={`${project.title} preview`}
+                fill
+                sizes="(min-width: 1024px) 896px, 100vw"
+                className="object-cover transition-transform duration-700 ease-out group-hover:scale-[1.02]"
+              />
+              <span className="absolute inset-0 grid place-items-center bg-black/0 text-sm font-semibold text-white opacity-0 transition duration-500 group-hover:bg-black/55 group-hover:opacity-100 group-focus-visible:bg-black/55 group-focus-visible:opacity-100">
+                Visit website
+              </span>
+            </a>
+          )}
           <figcaption className="mt-3 font-pixel text-xs text-muted">
-            {project.title} <span className="px-1 text-line">/</span> Frontend showcase
+            {project.title} <span className="px-1 text-line">/</span> {project.gallery?.length ? "Project gallery" : "Frontend showcase"}
           </figcaption>
         </figure>
       )}
