@@ -96,6 +96,7 @@ export const projects: Project[] = [
       { src: "/images/projects/Pasig/DriverPerformance.png", alt: "GoPasig driver performance", width: 1898, height: 907 },
       { src: "/images/projects/Pasig/IncidentReports.png", alt: "GoPasig incident reports", width: 1891, height: 902 },
       { src: "/images/projects/Pasig/FleetMaintenanceLogs.png", alt: "GoPasig fleet maintenance logs", width: 1891, height: 905 },
+      { src: "/images/projects/Pasig/LiveDispatchControl.png", alt: "GoPasig live dispatch control", width: 1891, height: 906 },
     ],
     mobileGallery: [
       { src: "/images/projects/Pasig/Driver_dashboard.png", alt: "GoPasig driver dashboard mobile view" },
