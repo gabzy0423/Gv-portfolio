@@ -94,23 +94,29 @@ export function ProjectDetails({ project }: { project: Project }) {
         </div>
       </div>
 
-      {project.mobileGallery?.length ? (
+      {project.gallery?.length && project.mobileGallery?.length ? (
+        <div className="mt-12 grid gap-10 lg:grid-cols-[minmax(0,1fr)_330px] lg:items-start">
+          <figure className="min-w-0">
+            <ProjectImageCarousel images={project.gallery} title={project.title} href={project.projectUrl} />
+            <figcaption className="mt-3 font-pixel text-xs text-muted">
+              {project.title} <span className="px-1 text-line">/</span> Fleet dashboards
+            </figcaption>
+          </figure>
+          <figure className="mx-auto w-full max-w-[330px] lg:mx-0">
+            <ProjectImageCarousel images={project.mobileGallery} title={project.title} href={project.projectUrl} layout="mobile" />
+            <figcaption className="mt-3 font-pixel text-xs text-muted">
+              {project.title} <span className="px-1 text-line">/</span> Mobile views
+            </figcaption>
+          </figure>
+        </div>
+      ) : project.gallery?.length ? (
         <figure className="mt-12">
-          <ProjectImageCarousel images={project.mobileGallery} title={project.title} href={project.projectUrl} layout="mobile" />
-          <figcaption className="mt-3 font-pixel text-xs text-muted">
-            {project.title} <span className="px-1 text-line">/</span> Mobile views
-          </figcaption>
-        </figure>
-      ) : null}
-
-      {project.gallery?.length ? (
-        <figure className={`${project.mobileGallery?.length ? "mt-10" : "mt-12"}`}>
           <ProjectImageCarousel images={project.gallery} title={project.title} href={project.projectUrl} />
           <figcaption className="mt-3 font-pixel text-xs text-muted">
-            {project.title} <span className="px-1 text-line">/</span> {project.mobileGallery?.length ? "Fleet dashboards" : "Project gallery"}
+            {project.title} <span className="px-1 text-line">/</span> Project gallery
           </figcaption>
         </figure>
-      ) : project.image && !project.mobileGallery?.length ? (
+      ) : project.image ? (
         <figure className="mt-12">
           <a
             href={project.projectUrl}
