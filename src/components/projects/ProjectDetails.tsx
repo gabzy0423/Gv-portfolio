@@ -11,7 +11,7 @@ const projectTwoTechnologyLabels = ["React.js", "JavaScript", "Vite", "Tailwind 
 const projectThreeTechnologyLabels = ["Next.js", "React.js", "TypeScript", "Tailwind CSS"];
 
 export function ProjectDetails({ project }: { project: Project }) {
-  const iconTechnologyLabels = project.slug === "project-one" ? projectOneTechnologyLabels : project.slug === "project-two" ? projectTwoTechnologyLabels : project.slug === "project-three" ? projectThreeTechnologyLabels : [];
+  const iconTechnologyLabels = project.slug === "devcore-digital-solutions-agency" ? projectOneTechnologyLabels : project.slug === "balay-ni-isay-resort-website" ? projectTwoTechnologyLabels : project.slug === "the-learning-lab" ? projectThreeTechnologyLabels : [];
   const detailTechnologies = technologies.filter(({ label }) => iconTechnologyLabels.includes(label));
 
   return (
@@ -70,7 +70,7 @@ export function ProjectDetails({ project }: { project: Project }) {
                     </svg>
                   </span>
                 ))}
-                {project.slug === "project-three" && (
+                {project.slug === "the-learning-lab" && (
                   <span title="Nodemailer" aria-label="Nodemailer" className="grid size-9 place-items-center rounded-lg border border-line bg-background/60">
                     <Mail aria-hidden="true" className="size-4.5" />
                   </span>

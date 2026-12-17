@@ -2,7 +2,7 @@ import type { Project } from "@/types/portfolio";
 
 export const projects: Project[] = [
   {
-    slug: "project-one",
+    slug: "devcore-digital-solutions-agency",
     title: "DevCore — Digital Solutions Agency",
     category: "Product platform",
     image: "/images/projects/DevCore/DevCore Digital Products Showcase.png",
@@ -17,7 +17,7 @@ export const projects: Project[] = [
     projectUrl: "https://dev-core-beryl.vercel.app/",
   },
   {
-    slug: "project-two",
+    slug: "balay-ni-isay-resort-website",
     title: "Balay ni Isay — Resort Website",
     category: "Hospitality website",
     image: "/images/projects/Balay/Balay_ni_isay.png",
@@ -31,7 +31,7 @@ export const projects: Project[] = [
     projectUrl: "https://balay-ni-isay.vercel.app/",
   },
   {
-    slug: "project-three",
+    slug: "the-learning-lab",
     title: "The Learning Lab",
     category: "Learning platform",
     image: "/images/projects/TTL/TTL.png",
