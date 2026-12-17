@@ -40,6 +40,7 @@ export function ProjectImageCarousel({
             src={image.src}
             alt={image.alt}
             fill
+            loading={index === activeIndex ? "eager" : "lazy"}
             sizes={isMobile ? "330px" : "(min-width: 1024px) 896px, 100vw"}
             className={fit === "contain" ? "object-contain" : "object-cover"}
           />
