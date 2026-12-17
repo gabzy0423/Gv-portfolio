@@ -5,6 +5,7 @@ import { NotchedProjectCard } from "@/components/ui/notched-project-card";
 const labels: Record<string, string[]> = {
   "project-one": ["Next.js", "TypeScript", "Tailwind CSS", "shadcn/ui"],
   "project-two": ["React.js", "JavaScript", "Vite", "Tailwind CSS"],
+  "project-three": ["Next.js", "React.js", "TypeScript", "Tailwind CSS"],
 };
 
 export function ProjectCard({ project }: { project: Project }) {

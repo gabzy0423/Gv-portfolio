@@ -32,16 +32,17 @@ export const projects: Project[] = [
   },
   {
     slug: "project-three",
-    title: "Third project placeholder",
-    category: "Commerce platform",
+    title: "The Learning Lab",
+    category: "Learning platform",
     image: "/images/projects/TTL.png",
     imageWidth: 1917,
     imageHeight: 893,
-    summary: "A final space for work that demonstrates a different part of your toolkit.",
+    summary:
+      "A responsive learning and digital solutions website featuring program pages, team and gallery sections, and a contact form with email delivery.",
     description:
-      "Describe what made this project interesting, what you owned, and what you would improve next time.",
+      "A responsive learning and digital solutions website featuring program pages, team and gallery sections, and a contact form with email delivery.",
     role: "Your role here",
-    technologies: ["Technology", "Framework", "Tool"],
+    technologies: ["Next.js 16", "React 19", "TypeScript", "Tailwind CSS"],
     outcome: "Add the result, metric, or lesson learned here.",
   },
   {
