@@ -110,7 +110,7 @@ export function ProjectDetails({ project }: { project: Project }) {
               <figure>
                 <ProjectImageCarousel images={project.gallery} title={project.title} href={project.projectUrl} />
                 <figcaption className="mt-3 font-pixel text-xs text-muted">
-                  {project.title} <span className="px-1 text-line">/</span> Fleet dashboards
+                  GoPasig <span className="px-1 text-line">/</span> Admin Dashboard
                 </figcaption>
               </figure>
             )}
