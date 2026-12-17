@@ -1,15 +1,17 @@
 import Image from "next/image";
 import Link from "next/link";
 import { RocketLaunchIcon } from "@heroicons/react/24/outline";
+import { Mail } from "lucide-react";
 import { technologies } from "@/data/technologies";
 import type { Project } from "@/types/portfolio";
 import { Breadcrumb, BreadcrumbItem, BreadcrumbLink, BreadcrumbList, BreadcrumbPage, BreadcrumbSeparator } from "@/components/ui/breadcrumb";
 
 const projectOneTechnologyLabels = ["Next.js", "TypeScript", "Tailwind CSS", "shadcn/ui"];
 const projectTwoTechnologyLabels = ["React.js", "JavaScript", "Vite", "Tailwind CSS"];
+const projectThreeTechnologyLabels = ["Next.js", "React.js", "TypeScript", "Tailwind CSS"];
 
 export function ProjectDetails({ project }: { project: Project }) {
-  const iconTechnologyLabels = project.slug === "project-one" ? projectOneTechnologyLabels : project.slug === "project-two" ? projectTwoTechnologyLabels : [];
+  const iconTechnologyLabels = project.slug === "project-one" ? projectOneTechnologyLabels : project.slug === "project-two" ? projectTwoTechnologyLabels : project.slug === "project-three" ? projectThreeTechnologyLabels : [];
   const detailTechnologies = technologies.filter(({ label }) => iconTechnologyLabels.includes(label));
 
   return (
@@ -68,6 +70,11 @@ export function ProjectDetails({ project }: { project: Project }) {
                     </svg>
                   </span>
                 ))}
+                {project.slug === "project-three" && (
+                  <span title="Nodemailer" aria-label="Nodemailer" className="grid size-9 place-items-center rounded-lg border border-line bg-background/60">
+                    <Mail aria-hidden="true" className="size-4.5" />
+                  </span>
+                )}
               </div>
             ) : (
               <div className="mt-2 flex flex-wrap gap-2">
