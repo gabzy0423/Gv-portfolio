@@ -60,13 +60,14 @@ export function Hero() {
             Let&apos;s build
             <RocketLaunchIcon aria-hidden="true" className="ml-3 size-4" />
           </Link>
-          <span
-            aria-disabled="true"
-            title="Resume coming soon"
-            className="inline-flex min-h-11 cursor-not-allowed items-center justify-center rounded-md bg-muted/15 px-3 py-2 font-pixel text-xs font-semibold text-muted sm:px-5 sm:py-3 sm:text-sm"
+          <a
+            href="/resume/vargasresume_dev.pdf"
+            target="_blank"
+            rel="noreferrer"
+            className="inline-flex min-h-11 items-center justify-center rounded-md bg-muted/15 px-3 py-2 font-pixel text-xs font-semibold text-muted transition-colors hover:bg-accent/10 hover:text-accent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-background sm:px-5 sm:py-3 sm:text-sm"
           >
             View my resume
-          </span>
+          </a>
         </div>
 
       </div>
