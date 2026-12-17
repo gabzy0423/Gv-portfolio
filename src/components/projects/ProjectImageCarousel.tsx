@@ -29,7 +29,7 @@ export function ProjectImageCarousel({
         target="_blank"
         rel="noreferrer"
         aria-label={`Visit ${title} website`}
-        className="group relative block aspect-video overflow-hidden bg-neutral-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-4 focus-visible:ring-offset-background"
+        className="group relative block aspect-[1.9/1] overflow-hidden bg-neutral-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-4 focus-visible:ring-offset-background"
       >
         <div
           className="absolute inset-0 flex transition-transform duration-500 ease-out motion-reduce:transition-none"
