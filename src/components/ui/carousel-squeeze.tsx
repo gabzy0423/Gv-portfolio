@@ -123,12 +123,7 @@ export function SqueezeCarousel({
               ) : (
                 <span className="absolute inset-0" style={{ background: slide.background }} aria-hidden="true" />
               )}
-              <span
-                className="pointer-events-none absolute inset-0 bg-neutral-950/55 transition-opacity duration-500"
-                style={{ opacity: isActive ? 0 : 1 }}
-                aria-hidden="true"
-              />
-              <span className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/70 via-black/5 to-transparent" aria-hidden="true" />
+              <span className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/10 to-transparent" aria-hidden="true" />
               <span className={cn("absolute inset-x-0 bottom-0 p-5 transition-opacity duration-300", isActive ? "opacity-100" : "opacity-0")}>
                 <span className="block font-pixel text-xs font-bold uppercase tracking-[0.14em] text-accent">{slide.title}</span>
                 <span className="mt-2 block max-w-xl text-xs leading-5 text-white/75">{slide.description}</span>
