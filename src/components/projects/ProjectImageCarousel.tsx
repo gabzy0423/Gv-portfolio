@@ -11,11 +11,13 @@ export function ProjectImageCarousel({
   title,
   href,
   layout = "landscape",
+  fit = "cover",
 }: {
   images: Screenshot[];
   title: string;
   href?: string;
   layout?: "landscape" | "mobile";
+  fit?: "cover" | "contain";
 }) {
   const [activeIndex, setActiveIndex] = useState(0);
   if (!images.length) return null;
@@ -37,7 +39,7 @@ export function ProjectImageCarousel({
             alt={image.alt}
             fill
             sizes={isMobile ? "330px" : "(min-width: 1024px) 896px, 100vw"}
-            className="object-cover"
+            className={fit === "contain" ? "object-contain" : "object-cover"}
           />
         </div>
       ))}

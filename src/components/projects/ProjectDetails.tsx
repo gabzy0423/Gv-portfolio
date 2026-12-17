@@ -101,7 +101,7 @@ export function ProjectDetails({ project }: { project: Project }) {
               <div className="space-y-8">
                 {project.gallery.map((image) => (
                   <figure key={image.src}>
-                    <ProjectImageCarousel images={[image]} title={project.title} />
+                    <ProjectImageCarousel images={[image]} title={project.title} fit="contain" />
                     <figcaption className="mt-3 font-pixel text-xs text-muted">{image.alt}</figcaption>
                   </figure>
                 ))}
