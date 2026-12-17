@@ -34,9 +34,9 @@ export const projects: Project[] = [
     slug: "project-three",
     title: "Third project placeholder",
     category: "Commerce platform",
-    image: "/images/projects/project-three-masonry.png",
-    imageWidth: 1122,
-    imageHeight: 1240,
+    image: "/images/projects/TTL.png",
+    imageWidth: 1917,
+    imageHeight: 893,
     summary: "A final space for work that demonstrates a different part of your toolkit.",
     description:
       "Describe what made this project interesting, what you owned, and what you would improve next time.",
