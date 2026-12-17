@@ -7,7 +7,7 @@ export type Project = {
   imageHeight?: number;
   imageFit?: "cover" | "contain";
   gallery?: { src: string; alt: string; width?: number; height?: number }[];
-  secondaryScreenshot?: { src: string; alt: string; width?: number; height?: number };
+  secondaryGallery?: { src: string; alt: string; width?: number; height?: number }[];
   mobileGallery?: { src: string; alt: string; width?: number; height?: number }[];
   galleryDisplay?: "carousel" | "stacked";
   summary: string;
