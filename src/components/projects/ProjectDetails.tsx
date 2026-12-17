@@ -94,41 +94,48 @@ export function ProjectDetails({ project }: { project: Project }) {
         </div>
       </div>
 
-      {project.image && (
+      {project.mobileGallery?.length ? (
         <figure className="mt-12">
-          {project.gallery?.length ? (
-            <ProjectImageCarousel
-              images={project.gallery}
-              title={project.title}
-              href={project.projectUrl}
-              layout={project.galleryLayout}
-            />
-          ) : (
-            <a
-              href={project.projectUrl}
-              target="_blank"
-              rel="noreferrer"
-              aria-label={`Visit ${project.title} website`}
-              className="group relative block overflow-hidden rounded-xl border border-line bg-surface focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-4 focus-visible:ring-offset-background"
-              style={{ aspectRatio: project.imageWidth && project.imageHeight ? `${project.imageWidth} / ${project.imageHeight}` : "16 / 9" }}
-            >
-              <Image
-                src={project.image}
-                alt={`${project.title} preview`}
-                fill
-                sizes="(min-width: 1024px) 896px, 100vw"
-                className="object-cover transition-transform duration-700 ease-out group-hover:scale-[1.02]"
-              />
-              <span className="absolute inset-0 grid place-items-center bg-black/0 text-sm font-semibold text-white opacity-0 transition duration-500 group-hover:bg-black/55 group-hover:opacity-100 group-focus-visible:bg-black/55 group-focus-visible:opacity-100">
-                Visit website
-              </span>
-            </a>
-          )}
+          <ProjectImageCarousel images={project.mobileGallery} title={project.title} href={project.projectUrl} layout="mobile" />
           <figcaption className="mt-3 font-pixel text-xs text-muted">
-            {project.title} <span className="px-1 text-line">/</span> {project.gallery?.length ? "Project gallery" : "Frontend showcase"}
+            {project.title} <span className="px-1 text-line">/</span> Mobile views
           </figcaption>
         </figure>
-      )}
+      ) : null}
+
+      {project.gallery?.length ? (
+        <figure className={`${project.mobileGallery?.length ? "mt-10" : "mt-12"}`}>
+          <ProjectImageCarousel images={project.gallery} title={project.title} href={project.projectUrl} />
+          <figcaption className="mt-3 font-pixel text-xs text-muted">
+            {project.title} <span className="px-1 text-line">/</span> {project.mobileGallery?.length ? "Fleet dashboards" : "Project gallery"}
+          </figcaption>
+        </figure>
+      ) : project.image && !project.mobileGallery?.length ? (
+        <figure className="mt-12">
+          <a
+            href={project.projectUrl}
+            target="_blank"
+            rel="noreferrer"
+            aria-label={`Visit ${project.title} website`}
+            className="group relative block overflow-hidden rounded-xl border border-line bg-surface focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-4 focus-visible:ring-offset-background"
+            style={{ aspectRatio: project.imageWidth && project.imageHeight ? `${project.imageWidth} / ${project.imageHeight}` : "16 / 9" }}
+          >
+            <Image
+              src={project.image}
+              alt={`${project.title} preview`}
+              fill
+              sizes="(min-width: 1024px) 896px, 100vw"
+              className="object-cover transition-transform duration-700 ease-out group-hover:scale-[1.02]"
+            />
+            <span className="absolute inset-0 grid place-items-center bg-black/0 text-sm font-semibold text-white opacity-0 transition duration-500 group-hover:bg-black/55 group-hover:opacity-100 group-focus-visible:bg-black/55 group-focus-visible:opacity-100">
+              Visit website
+            </span>
+          </a>
+          <figcaption className="mt-3 font-pixel text-xs text-muted">
+            {project.title} <span className="px-1 text-line">/</span> Frontend showcase
+          </figcaption>
+        </figure>
+      ) : null}
     </article>
   );
 }
