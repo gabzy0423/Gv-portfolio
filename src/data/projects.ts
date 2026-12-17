@@ -73,8 +73,8 @@ export const projects: Project[] = [
   },
   {
     slug: "project-four",
-    title: "Fourth project placeholder",
-    category: "Business system",
+    title: "GoPasig — Fleet & Transit Operations Platform",
+    category: "Public transport platform",
     image: "/images/projects/Pasig/Pasig_Login.png",
     imageWidth: 1887,
     imageHeight: 906,
@@ -106,12 +106,12 @@ export const projects: Project[] = [
       { src: "/images/projects/Pasig/Driver_dashboard.png", alt: "GoPasig driver dashboard mobile view" },
       { src: "/images/projects/Pasig/Commuter_dashboard.png", alt: "GoPasig commuter dashboard mobile view" },
     ],
-    summary: "Add another featured project, product, or case study here.",
+    summary: "A Laravel-based fleet and commuter platform for the Pasig City Libreng Sakay program.",
     description:
-      "Replace this placeholder with the project context, your contribution, implementation details, and outcome.",
-    role: "Your role here",
-    technologies: ["Technology", "Framework", "Tool"],
-    outcome: "Add the result, metric, or lesson learned here.",
+      "A full-stack operations system that brings together bus and driver management, dispatch, live fleet monitoring, route schedules, maintenance, service alerts, commuter tracking, and operational analytics in one workflow.",
+    role: "Full-stack developer",
+    technologies: ["PHP", "Laravel 12", "Livewire", "MySQL", "Tailwind CSS", "Alpine.js"],
+    outcome: "Unified fleet operations and commuter service workflows into one responsive web platform for day-to-day transport coordination.",
   },
   {
     slug: "project-five",
