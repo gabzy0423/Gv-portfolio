@@ -34,7 +34,7 @@ export const projects: Project[] = [
     slug: "project-three",
     title: "The Learning Lab",
     category: "Learning platform",
-    image: "/images/projects/TTL.png",
+    image: "/images/projects/TTL/TTL.png",
     imageWidth: 1917,
     imageHeight: 893,
     summary:
