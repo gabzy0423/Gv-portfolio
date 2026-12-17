@@ -99,7 +99,7 @@ export function SqueezeCarousel({
               className={cn(
                 "group relative min-w-0 overflow-hidden rounded-lg border border-line text-left outline-none",
                 "focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-background",
-                slide.imageFit === "contain" ? "bg-neutral-950" : "bg-surface",
+                slide.imageFit === "contain" ? "bg-white" : "bg-surface",
                 isActive ? "basis-[58%]" : "basis-[8%]",
               )}
               style={{
