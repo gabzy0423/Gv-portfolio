@@ -2,6 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { RocketLaunchIcon } from "@heroicons/react/24/outline";
 import { Mail } from "lucide-react";
+import { siAlpinedotjs, siLivewire } from "simple-icons";
 import { technologies } from "@/data/technologies";
 import type { Project } from "@/types/portfolio";
 import { ProjectImageCarousel } from "@/components/projects/ProjectImageCarousel";
@@ -10,9 +11,10 @@ import { Breadcrumb, BreadcrumbItem, BreadcrumbLink, BreadcrumbList, BreadcrumbP
 const projectOneTechnologyLabels = ["Next.js", "TypeScript", "Tailwind CSS", "shadcn/ui"];
 const projectTwoTechnologyLabels = ["React.js", "JavaScript", "Vite", "Tailwind CSS"];
 const projectThreeTechnologyLabels = ["Next.js", "React.js", "TypeScript", "Tailwind CSS"];
+const projectFourTechnologyLabels = ["PHP", "Laravel", "MySQL", "Tailwind CSS"];
 
 export function ProjectDetails({ project }: { project: Project }) {
-  const iconTechnologyLabels = project.slug === "devcore-digital-solutions-agency" ? projectOneTechnologyLabels : project.slug === "balay-ni-isay-resort-website" ? projectTwoTechnologyLabels : project.slug === "the-learning-lab" ? projectThreeTechnologyLabels : [];
+  const iconTechnologyLabels = project.slug === "devcore-digital-solutions-agency" ? projectOneTechnologyLabels : project.slug === "balay-ni-isay-resort-website" ? projectTwoTechnologyLabels : project.slug === "the-learning-lab" ? projectThreeTechnologyLabels : project.slug === "project-four" ? projectFourTechnologyLabels : [];
   const detailTechnologies = technologies.filter(({ label }) => iconTechnologyLabels.includes(label));
 
   return (
@@ -76,6 +78,13 @@ export function ProjectDetails({ project }: { project: Project }) {
                     <Mail aria-hidden="true" className="size-4.5" />
                   </span>
                 )}
+                {project.slug === "project-four" && [siLivewire, siAlpinedotjs].map((icon) => (
+                  <span key={icon.title} title={icon.title} aria-label={icon.title} className="grid size-9 place-items-center rounded-lg border border-line bg-background/60">
+                    <svg aria-hidden="true" className="size-4.5" viewBox="0 0 24 24" style={{ fill: `#${icon.hex}` }}>
+                      <path d={icon.path} />
+                    </svg>
+                  </span>
+                ))}
               </div>
             ) : (
               <div className="mt-2 flex flex-wrap gap-2">
