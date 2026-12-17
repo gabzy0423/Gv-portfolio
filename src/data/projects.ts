@@ -40,10 +40,11 @@ export const projects: Project[] = [
     summary:
       "A responsive learning and digital solutions website featuring program pages, team and gallery sections, and a contact form with email delivery.",
     description:
-      "A responsive learning and digital solutions website featuring program pages, team and gallery sections, and a contact form with email delivery.",
-    role: "Your role here",
-    technologies: ["Next.js 16", "React 19", "TypeScript", "Tailwind CSS"],
-    outcome: "Add the result, metric, or lesson learned here.",
+      "A responsive website for The Learning Lab, with learning program pages, digital solutions, team profiles, a photo and video gallery, and a working contact form.",
+    role: "Full-stack developer",
+    technologies: ["Next.js 16", "React 19", "TypeScript", "Tailwind CSS", "Nodemailer"],
+    outcome:
+      "Delivered a polished, mobile-friendly website with a contact form that sends inquiries through Hostinger Email.",
   },
   {
     slug: "project-four",
