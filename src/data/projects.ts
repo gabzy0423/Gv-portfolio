@@ -45,30 +45,6 @@ export const projects: Project[] = [
   },
 
   {
-    slug: "balay-ni-isay-resort-website",
-    title: "Balay ni Isay — Resort Website",
-    category: "Hospitality website",
-    image: "/images/projects/Balay/Balay_ni_isay.png",
-    imageWidth: 1416,
-    imageHeight: 705,
-    imageFit: "contain",
-    gallery: [
-      { src: "/images/projects/Balay/Balay_ni_isay.png", alt: "Balay ni Isay resort homepage" },
-      { src: "/images/projects/Balay/Section1.png", alt: "Balay ni Isay website, section 1" },
-      { src: "/images/projects/Balay/Section2.png", alt: "Balay ni Isay website, section 2" },
-      { src: "/images/projects/Balay/Section3.png", alt: "Balay ni Isay website, section 3" },
-      { src: "/images/projects/Balay/Section4.png", alt: "Balay ni Isay website, section 4" },
-      { src: "/images/projects/Balay/Section5.png", alt: "Balay ni Isay website, section 5" },
-    ],
-    summary: "A resort website that showcases amenities, packages, rates, and contact details for potential guests.",
-    description: "A responsive resort website designed to help guests explore Balay ni Isay and plan their stay.",
-    role: "Frontend Dev",
-    technologies: ["React", "JavaScript", "Vite", "Tailwind CSS", "React Router"],
-    outcome: "A clear digital presence that makes the resort easier to explore and discover.",
-    projectUrl: "https://balay-ni-isay.vercel.app/",
-  },
-
-  {
     slug: "the-learning-lab",
     title: "The Learning Lab",
     category: "Learning platform",
@@ -93,6 +69,30 @@ export const projects: Project[] = [
     outcome:
       "Delivered a polished, mobile-friendly website with a contact form that sends inquiries through Hostinger Email.",
     projectUrl: "https://the-learning-lab-phi.vercel.app/",
+  },
+
+  {
+    slug: "balay-ni-isay-resort-website",
+    title: "Balay ni Isay — Resort Website",
+    category: "Hospitality website",
+    image: "/images/projects/Balay/Balay_ni_isay.png",
+    imageWidth: 1416,
+    imageHeight: 705,
+    imageFit: "contain",
+    gallery: [
+      { src: "/images/projects/Balay/Balay_ni_isay.png", alt: "Balay ni Isay resort homepage" },
+      { src: "/images/projects/Balay/Section1.png", alt: "Balay ni Isay website, section 1" },
+      { src: "/images/projects/Balay/Section2.png", alt: "Balay ni Isay website, section 2" },
+      { src: "/images/projects/Balay/Section3.png", alt: "Balay ni Isay website, section 3" },
+      { src: "/images/projects/Balay/Section4.png", alt: "Balay ni Isay website, section 4" },
+      { src: "/images/projects/Balay/Section5.png", alt: "Balay ni Isay website, section 5" },
+    ],
+    summary: "A resort website that showcases amenities, packages, rates, and contact details for potential guests.",
+    description: "A responsive resort website designed to help guests explore Balay ni Isay and plan their stay.",
+    role: "Frontend Dev",
+    technologies: ["React", "JavaScript", "Vite", "Tailwind CSS", "React Router"],
+    outcome: "A clear digital presence that makes the resort easier to explore and discover.",
+    projectUrl: "https://balay-ni-isay.vercel.app/",
   },
 
   {
