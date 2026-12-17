@@ -7,6 +7,7 @@ export type Project = {
   imageHeight?: number;
   imageFit?: "cover" | "contain";
   gallery?: { src: string; alt: string }[];
+  galleryLayout?: "landscape" | "mobile";
   summary: string;
   description: string;
   role: string;

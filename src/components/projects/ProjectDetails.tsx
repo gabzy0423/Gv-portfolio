@@ -98,9 +98,10 @@ export function ProjectDetails({ project }: { project: Project }) {
         <figure className="mt-12">
           {project.gallery?.length ? (
             <ProjectImageCarousel
-              images={[{ src: project.image, alt: `${project.title} homepage preview` }, ...project.gallery]}
+              images={project.gallery}
               title={project.title}
               href={project.projectUrl}
+              layout={project.galleryLayout}
             />
           ) : (
             <a

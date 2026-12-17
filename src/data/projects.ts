@@ -10,6 +10,7 @@ export const projects: Project[] = [
     imageHeight: 941,
     imageFit: "contain",
     gallery: [
+      { src: "/images/projects/DevCore/DevCore Digital Products Showcase.png", alt: "DevCore homepage preview" },
       { src: "/images/projects/DevCore/Section1.png", alt: "DevCore digital solutions and service cards" },
       { src: "/images/projects/DevCore/Section2.png", alt: "DevCore team profiles" },
     ],
@@ -30,6 +31,7 @@ export const projects: Project[] = [
     imageHeight: 705,
     imageFit: "contain",
     gallery: [
+      { src: "/images/projects/Balay/Balay_ni_isay.png", alt: "Balay ni Isay resort homepage" },
       { src: "/images/projects/Balay/Section1.png", alt: "Balay ni Isay website, section 1" },
       { src: "/images/projects/Balay/Section2.png", alt: "Balay ni Isay website, section 2" },
       { src: "/images/projects/Balay/Section3.png", alt: "Balay ni Isay website, section 3" },
@@ -52,6 +54,7 @@ export const projects: Project[] = [
     imageHeight: 893,
     imageFit: "contain",
     gallery: [
+      { src: "/images/projects/TTL/TTL.png", alt: "The Learning Lab homepage" },
       { src: "/images/projects/TTL/Section1.png", alt: "The Learning Lab website, section 1" },
       { src: "/images/projects/TTL/Section2.png", alt: "The Learning Lab website, section 2" },
       { src: "/images/projects/TTL/Section3.png", alt: "The Learning Lab website, section 3" },
@@ -76,6 +79,11 @@ export const projects: Project[] = [
     imageWidth: 1887,
     imageHeight: 906,
     imageFit: "contain",
+    galleryLayout: "mobile",
+    gallery: [
+      { src: "/images/projects/Pasig/Driver_dashboard.png", alt: "GoPasig driver dashboard mobile view" },
+      { src: "/images/projects/Pasig/Commuter_dashboard.png", alt: "GoPasig commuter dashboard mobile view" },
+    ],
     summary: "Add another featured project, product, or case study here.",
     description:
       "Replace this placeholder with the project context, your contribution, implementation details, and outcome.",
