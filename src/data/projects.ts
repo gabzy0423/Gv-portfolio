@@ -5,7 +5,7 @@ export const projects: Project[] = [
     slug: "project-one",
     title: "DevCore — Digital Solutions Agency",
     category: "Product platform",
-    image: "/images/projects/DevCore Digital Products Showcase.png",
+    image: "/images/projects/DevCore/DevCore Digital Products Showcase.png",
     imageWidth: 1672,
     imageHeight: 941,
     summary: "A modern software agency website showcasing digital solutions and technical expertise.",
