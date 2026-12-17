@@ -31,10 +31,10 @@ type Contribution = {
 
 const contributionClasses = [
   "bg-zinc-200 dark:bg-zinc-800",
-  "bg-emerald-300 dark:bg-emerald-800",
-  "bg-emerald-400 dark:bg-emerald-700",
-  "bg-emerald-500 dark:bg-emerald-500",
-  "bg-emerald-600 dark:bg-emerald-300",
+  "bg-blue-200 dark:bg-blue-900",
+  "bg-blue-300 dark:bg-blue-700",
+  "bg-blue-500 dark:bg-blue-500",
+  "bg-blue-700 dark:bg-blue-300",
 ];
 
 const monthNames = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
