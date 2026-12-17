@@ -126,20 +126,6 @@ export function SqueezeCarousel({
         })}
       </div>
 
-      <div className="mt-5 flex items-start justify-between gap-6">
-        <div className="min-w-0">
-          <p className="font-pixel text-sm font-bold text-foreground">{slides[active].title}</p>
-          <p className="mt-1 max-w-2xl text-sm leading-6 text-muted">{slides[active].description}</p>
-        </div>
-        {slides[active].href && slides[active].action && (
-          <a
-            href={slides[active].href}
-            className="shrink-0 font-pixel text-xs font-semibold text-muted transition-colors hover:text-accent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
-          >
-            {slides[active].action} →
-          </a>
-        )}
-      </div>
     </div>
   );
 }
