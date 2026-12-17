@@ -7,7 +7,7 @@ const labels: Record<string, string[]> = {
   "devcore-digital-solutions-agency": ["Next.js", "TypeScript", "Tailwind CSS", "shadcn/ui"],
   "balay-ni-isay-resort-website": ["React.js", "JavaScript", "Vite", "Tailwind CSS"],
   "the-learning-lab": ["Next.js", "React.js", "TypeScript", "Tailwind CSS"],
-  "project-four": ["PHP", "Laravel", "MySQL", "Tailwind CSS"],
+  "gopasig-fleet-transit-operations-platform": ["PHP", "Laravel", "MySQL", "Tailwind CSS"],
 };
 
 export function ProjectCard({ project }: { project: Project }) {
@@ -19,7 +19,7 @@ export function ProjectCard({ project }: { project: Project }) {
           {icons.map(({ label, icon }) => (
             <span key={label} title={label} aria-label={label}><svg aria-hidden="true" className="size-5" viewBox="0 0 24 24" style={{ fill: `#${icon.hex}` }}><path d={icon.path} /></svg></span>
           ))}
-          {project.slug === "project-four" && [siLivewire, siAlpinedotjs].map((icon) => (
+          {project.slug === "gopasig-fleet-transit-operations-platform" && [siLivewire, siAlpinedotjs].map((icon) => (
             <span key={icon.title} title={icon.title} aria-label={icon.title}><svg aria-hidden="true" className="size-5" viewBox="0 0 24 24" style={{ fill: `#${icon.hex}` }}><path d={icon.path} /></svg></span>
           ))}
         </> : project.technologies.map((technology) => (

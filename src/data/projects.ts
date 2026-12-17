@@ -72,7 +72,7 @@ export const projects: Project[] = [
     projectUrl: "https://the-learning-lab-phi.vercel.app/",
   },
   {
-    slug: "project-four",
+    slug: "gopasig-fleet-transit-operations-platform",
     title: "GoPasig — Fleet & Transit Operations Platform",
     category: "Public transport platform",
     image: "/images/projects/Pasig/Pasig_Login.png",

@@ -14,7 +14,7 @@ const projectThreeTechnologyLabels = ["Next.js", "React.js", "TypeScript", "Tail
 const projectFourTechnologyLabels = ["PHP", "Laravel", "MySQL", "Tailwind CSS"];
 
 export function ProjectDetails({ project }: { project: Project }) {
-  const iconTechnologyLabels = project.slug === "devcore-digital-solutions-agency" ? projectOneTechnologyLabels : project.slug === "balay-ni-isay-resort-website" ? projectTwoTechnologyLabels : project.slug === "the-learning-lab" ? projectThreeTechnologyLabels : project.slug === "project-four" ? projectFourTechnologyLabels : [];
+  const iconTechnologyLabels = project.slug === "devcore-digital-solutions-agency" ? projectOneTechnologyLabels : project.slug === "balay-ni-isay-resort-website" ? projectTwoTechnologyLabels : project.slug === "the-learning-lab" ? projectThreeTechnologyLabels : project.slug === "gopasig-fleet-transit-operations-platform" ? projectFourTechnologyLabels : [];
   const detailTechnologies = technologies.filter(({ label }) => iconTechnologyLabels.includes(label));
 
   return (
@@ -78,7 +78,7 @@ export function ProjectDetails({ project }: { project: Project }) {
                     <Mail aria-hidden="true" className="size-4.5" />
                   </span>
                 )}
-                {project.slug === "project-four" && [siLivewire, siAlpinedotjs].map((icon) => (
+                {project.slug === "gopasig-fleet-transit-operations-platform" && [siLivewire, siAlpinedotjs].map((icon) => (
                   <span key={icon.title} title={icon.title} aria-label={icon.title} className="grid size-9 place-items-center rounded-lg border border-line bg-background/60">
                     <svg aria-hidden="true" className="size-4.5" viewBox="0 0 24 24" style={{ fill: `#${icon.hex}` }}>
                       <path d={icon.path} />

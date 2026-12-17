@@ -7,6 +7,7 @@ const nextConfig: NextConfig = {
       { source: "/projects/project-one", destination: "/projects/devcore-digital-solutions-agency", permanent: true },
       { source: "/projects/project-two", destination: "/projects/balay-ni-isay-resort-website", permanent: true },
       { source: "/projects/project-three", destination: "/projects/the-learning-lab", permanent: true },
+      { source: "/projects/project-four", destination: "/projects/gopasig-fleet-transit-operations-platform", permanent: true },
     ];
   },
   experimental: {
