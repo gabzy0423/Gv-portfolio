@@ -118,7 +118,7 @@ export function ProjectDetails({ project }: { project: Project }) {
               <figure className="mt-8">
                 <ProjectImageCarousel images={[project.secondaryScreenshot]} title={project.title} fit="contain" />
                 <figcaption className="mt-3 font-pixel text-xs text-muted">
-                  {project.title} <span className="px-1 text-line">/</span> Fleet operator dashboard
+                  GoPasig <span className="px-1 text-line">/</span> Fleet operator dashboard
                 </figcaption>
               </figure>
             )}
