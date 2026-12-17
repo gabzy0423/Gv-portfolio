@@ -214,15 +214,15 @@ body {
 }
 
 .tech-stack-row-1 .tech-stack-row-track {
-  animation: tech-stack-row-left 28s linear infinite;
+  animation: tech-stack-row-left 40s linear infinite;
 }
 
 .tech-stack-row-2 .tech-stack-row-track {
-  animation: tech-stack-row-right 32s linear infinite;
+  animation: tech-stack-row-right 46s linear infinite;
 }
 
 .tech-stack-row-3 .tech-stack-row-track {
-  animation: tech-stack-row-left 36s linear infinite;
+  animation: tech-stack-row-left 52s linear infinite;
 }
 
 .tech-stack-row:hover .tech-stack-row-track,
